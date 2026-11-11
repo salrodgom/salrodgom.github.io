@@ -265,6 +265,12 @@ main {
 
 .pub-list .pub-badges img {
   height: 20px;
+  display: block;   /* no inline baseline gap: linked and bare badges align */
+}
+
+.pub-list .pub-badges a {
+  display: block;
+  line-height: 0;
 }
 
 .pub-list .pub-note {
