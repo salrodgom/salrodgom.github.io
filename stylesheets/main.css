@@ -240,8 +240,13 @@ main {
 }
 
 .pub-list {
-  list-style: none;
-  padding: 0;
+  list-style: decimal;
+  padding: 0 0 0 1.75rem;
+}
+
+.pub-list > li::marker {
+  color: #555;
+  font-weight: 700;
 }
 
 .pub-list > li {
@@ -277,6 +282,14 @@ main {
   font-size: 0.85rem;
   color: #666;
   margin-top: 0.3rem;
+}
+
+.pub-thesis {
+  margin-left: 1.75rem;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 0.92rem;
+  line-height: 1.55;
 }
 
 .pub-cover {
