@@ -33,6 +33,29 @@
 
   // Initialise on DOM ready
   document.addEventListener('DOMContentLoaded', function () {
+    var entries = document.querySelectorAll('.pub-list > li');
+    for (var entryIndex = 0; entryIndex < entries.length; entryIndex++) {
+      var summaries = entries[entryIndex].querySelectorAll('.pub-summary');
+      if (!summaries.length) continue;
+
+      var details = document.createElement('details');
+      details.className = 'pub-details';
+      var label = document.createElement('summary');
+      var englishLabel = document.createElement('span');
+      englishLabel.setAttribute('data-lang', 'en');
+      englishLabel.textContent = 'Summary';
+      var spanishLabel = document.createElement('span');
+      spanishLabel.setAttribute('data-lang', 'es');
+      spanishLabel.textContent = 'Resumen';
+      label.appendChild(englishLabel);
+      label.appendChild(spanishLabel);
+      details.appendChild(label);
+      summaries[0].parentNode.insertBefore(details, summaries[0]);
+      for (var summaryIndex = 0; summaryIndex < summaries.length; summaryIndex++) {
+        details.appendChild(summaries[summaryIndex]);
+      }
+    }
+
     setLang(getLang());
 
     // Bind click handlers on language buttons
