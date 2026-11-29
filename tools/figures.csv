@@ -1,0 +1,8 @@
+imagen,titulo,modo,vista,ccdc,cif_usado,doi
+struct_HPM-16.png,HPM-16 (framework),zeolite,auto [001],2097880,"IZA-SC, CIF de los autores (as-made): https://europe.iza-structure.org/IZA-SC/XRD_cif.php?ID=10066",10.1002/anie.202106734
+struct_ZEO-5.png,ZEO-5,zeolite,auto [001],2288122,"IZA-SC, CIF del material: https://europe.iza-structure.org/IZA-SC/mat_cif.php?ID=307",10.1038/s41586-024-07194-6
+struct_HPM-18.png,HPM-18,zeolite,auto [010],2476607,"IZA-SC, CIF de los autores (Rietveld P-1): https://europe.iza-structure.org/IZA-SC/XRD_cif.php?ID=10102",10.1039/D5TA06932G
+struct_TAMOF-1.png,TAMOF-1,mof,auto [-1-11],1898811,COD 4128771: https://www.crystallography.net/cod/4128771.cif,10.1021/jacs.9b06500
+struct_Co-sod-ZMOF-205.png,Co-sod-ZMOF-205,mof,auto [-1-11],2261742,~/Dropbox/documentos/articulos/ZMOF.zip: ZMOF/end/cifs + checkcif/Co-sod-ZMOF-205 - KME_1471_SQ.cif,10.1038/s44160-023-00401-8
+(pendiente),HPM-3,zeolite,auto,2390886,CCDC (descarga manual),10.1021/acs.inorgchem.4c04881
+(pendiente),ZEO-4A / ZEO-4B,zeolite,auto,"2249198, 2249199",CCDC (descarga manual),10.1038/s41586-024-07194-6
